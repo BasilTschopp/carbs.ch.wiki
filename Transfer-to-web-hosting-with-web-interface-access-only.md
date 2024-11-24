@@ -1,1 +1,3 @@
-x
+# env-File
+APP_ENV=production
+APP_DEBUG=false
